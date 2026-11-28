@@ -1,0 +1,20 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+[package]
+name = "podmesh-iscsi"
+version = "2.5.4"
+edition = "2021"
+license = "AGPL-3.0-or-later"
+description = "Sovereign RFC 3720 / SBC-3 iSCSI Target Gateway for MeshFS Block Volumes (Hyper-V, VMware ESXi, XCP-ng, Windows, Linux)"
+repository = "https://github.com/xavdp-pro/podmesh-iscsi"
+
+[[bin]]
+name = "podmesh-iscsi"
+path = "src/main.rs"
+
+[dependencies]
+blake3 = "1.5"
+clap = { version = "4", features = ["derive", "env"] }
+libc = "0.2"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1", features = ["full"] }
