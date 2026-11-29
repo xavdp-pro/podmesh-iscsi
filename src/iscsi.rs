@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-//! RFC 3720 iSCSI Target Engine & SPC-4 / SBC-3 SCSI Command Processor (`podmesh-iscsi` v2.5.4).
+//! RFC 3720 iSCSI Target Engine & SPC-4 / SBC-3 SCSI Command Processor (`podmesh-iscsi` v2.5.6).
 //!
 //! Supported Initiators:
 //! - Linux `open-iscsi` (`iscsiadm` / `iscsid`)

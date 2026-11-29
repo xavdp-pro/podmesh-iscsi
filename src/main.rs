@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-//! `podmesh-iscsi` v2.5.4 — Sovereign Userspace RFC 3720 / SBC-3 iSCSI Target Gateway for MeshFS.
+//! `podmesh-iscsi` v2.5.6 — Sovereign Userspace RFC 3720 / SBC-3 iSCSI Target Gateway for MeshFS.
 //!
 //! Exposes any MeshFS `nbd+unix://` crash-consistent volume or `64 KiB`-aligned sparse backing
 //! volume over standard TCP iSCSI (`:3260`) with RFC 1994 One-Way / Mutual CHAP authentication,
@@ -22,7 +22,7 @@ use tokio::net::{TcpListener, TcpStream};
 #[derive(Parser, Debug)]
 #[command(
     name = "podmesh-iscsi",
-    version = "2.5.4",
+    version = "2.5.6",
     about = "Sovereign RFC 3720 / SBC-3 iSCSI Target Gateway for MeshFS Block Volumes"
 )]
 struct Cli {
@@ -203,7 +203,7 @@ async fn main() {
             };
 
             println!(
-                "podmesh-iscsi v2.5.4 listening on {} | target={} | size={} MiB | serial={} | chap={}",
+                "podmesh-iscsi v2.5.6 listening on {} | target={} | size={} MiB | serial={} | chap={}",
                 listen,
                 target_iqn,
                 backend.size_bytes() / (1024 * 1024),
