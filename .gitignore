@@ -3,3 +3,7 @@
 *.raw
 *.sec
 .DS_Store
+*.deb
+dist/*.deb
+
+dist/
